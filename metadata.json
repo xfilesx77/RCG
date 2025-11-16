@@ -1,0 +1,5 @@
+{
+  "name": "Render Mova",
+  "description": "A powerful User Generated Content (UGC) application powered by the Gemini API. Create, edit, and analyze images and videos with advanced AI capabilities, including text-to-video with Veo, image generation with Imagen, and intelligent chat with search grounding.",
+  "requestFramePermissions": []
+}
